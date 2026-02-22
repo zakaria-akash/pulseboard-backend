@@ -1,16 +1,16 @@
 {
   "name": "pulseboard-backend",
   "version": "1.0.0",
-  "description": "PulseBoard — Uptime & Incident Control Room: REST API, WebSockets, SSE, and streaming endpoints.",
+  "description": "PulseBoard \u2014 Uptime & Incident Control Room: REST API, WebSockets, SSE, and streaming endpoints.",
   "private": true,
   "engines": {
     "node": ">=20.0.0",
     "npm": ">=10.0.0"
   },
   "scripts": {
-    "dev": "ts-node-dev --project tsconfig.dev.json --respawn --transpile-only --exit-child src/server.ts",
-    "build": "tsc --project tsconfig.build.json",
-    "start": "node dist/server.js",
+    "dev": "node init && ts-node-dev --project tsconfig.dev.json --respawn --transpile-only --exit-child src/server.ts",
+    "build": "node init && tsc --project tsconfig.build.json",
+    "start": "node init && node dist/server.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint \"src/**/*.ts\" \"tests/**/*.ts\"",
     "lint:fix": "eslint \"src/**/*.ts\" \"tests/**/*.ts\" --fix",
@@ -37,6 +37,8 @@
     "node-cron": "^3.0.3",
     "pino": "^9.6.0",
     "pino-pretty": "^13.0.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
     "uuid": "^11.0.5",
     "ws": "^8.18.0",
     "zod": "^3.24.1"
@@ -53,6 +55,8 @@
     "@types/node": "^22.10.7",
     "@types/node-cron": "^3.0.11",
     "@types/supertest": "^6.0.2",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.8",
     "@types/uuid": "^10.0.0",
     "@types/ws": "^8.5.13",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
