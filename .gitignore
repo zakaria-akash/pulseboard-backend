@@ -7,8 +7,6 @@
 # =============================================================================
 # ENVIRONMENT & SECRETS
 # =============================================================================
-.env
-.env.*
 !.env.example
 !.env.test.example
 *.pem
@@ -146,7 +144,6 @@ aux
 # =============================================================================
 
 # Visual Studio Code
-.vscode/
 !.vscode/extensions.json
 !.vscode/settings.json.example
 
@@ -299,3 +296,4 @@ temp/
 scratch/
 sandbox/
 playground/
+config.bat
